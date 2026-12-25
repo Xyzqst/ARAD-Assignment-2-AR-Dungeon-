@@ -1,0 +1,40 @@
+GUARDIANS OF THE ANCIENT REALMS | 21 ANIMATION TAKES
+
+7 separate FBX takes per character: Idle, Walk, Run, Attack 01, Attack 02, Get Hit, Death.
+These are skeleton-only FBXs at 24 fps. Import the corresponding character first, then load one take onto its matching 52-bone armature. In Blender, the editable studio already includes all 21 named Actions. Select the corresponding armature in the Action Editor.
+Idle, Walk and Run are in-place locomotion clips. The project trailer uses separate performances. Its downloaded Mixamo clips are not redistributed. The character FBXs can also be uploaded to Mixamo to apply animations downloaded separately.
+
+Sources: Quaternius Universal Animation Library 1 and 2, CC0 1.0; retargeted to the characters.
+https://quaternius.com/packs/universalanimationlibrary.html
+https://quaternius.com/packs/universalanimationlibrary2.html
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Anubi
+
+Idle: 48 frames | Anubi | Idle | CC0 | Muso stabile
+Walk: 32 frames | Anubi | Camminata | CC0 | Muso stabile
+Run: 24 frames | Anubi | Corsa | CC0 | Muso stabile
+Attack 01: 36 frames | Vertex Soul Studios | original keyed animation on Quaternius CC0 neutral guard
+Attack 02: 36 frames | Vertex Soul Studios | original keyed animation on Quaternius CC0 neutral guard
+Get Hit: 24 frames | Anubi | Colpito | CC0 | Muso stabile
+Death: 56 frames | Anubi | Morte | CC0 | Muso stabile
+
+Maya
+
+Idle: 71 frames | Quaternius CC0 | Crouch_Idle_Loop
+Walk: 33 frames | Quaternius CC0 | Walk_Loop
+Run: 17 frames | Quaternius CC0 | Sprint_Loop
+Attack 01: 32 frames | Quaternius CC0 | Sword_Regular_A + Sword_Regular_A_Rec
+Attack 02: 36 frames | Quaternius CC0 | Sword_Regular_B + Sword_Regular_B_Rec
+Get Hit: 21 frames | Quaternius CC0 | Hit_Chest
+Death: 59 frames | Quaternius CC0 | Hit_Knockback
+
+Cavaliere
+
+Idle: 41 frames | Quaternius CC0 | Sword_Idle
+Walk: 33 frames | Quaternius CC0 | Walk_Loop (braccia rifinite)
+Run: 23 frames | Quaternius CC0 | Jog_Fwd_Loop
+Attack 01: 38 frames | Quaternius CC0 | posa rifinita per la corazza
+Attack 02: 39 frames | Quaternius CC0 | posa rifinita per la corazza
+Get Hit: 18 frames | Quaternius CC0 | Hit_Chest
+Death: 67 frames | Quaternius CC0 | Death01

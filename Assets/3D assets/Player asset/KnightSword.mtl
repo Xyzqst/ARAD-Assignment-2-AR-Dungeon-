@@ -1,0 +1,3 @@
+newmtl SwordMat
+Kd 1 1 1
+map_Kd Sword_BaseColor.png
